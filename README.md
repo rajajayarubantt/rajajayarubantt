@@ -6,7 +6,6 @@ Building & Researching things at the intersection of AI/ML, SaaS and real-world 
 
 - 🌍 I'm based in India | Bengaluru
 - ✉️ You can contact me at [rajajayarubant@gmail.com](mailto:rajajayarubant@gmail.com)
-- 🚀 I'm currently working on [ZeroLLM](http://https://github.com/rajajayarubantt/ZeroLLM)
 - 🧠 I'm currently learning Optimizing LLM Cache optimization
 - 👥 I'm looking to collaborate on Opensource Ai/ML based proejcts
 
