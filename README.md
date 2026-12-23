@@ -1,6 +1,6 @@
 # Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'm Ruban
 
-## Ai/ML Engineer | Researcher
+## Staff Engineer | Indie Researcher
 
 Building & Researching things at the intersection of AI/ML, SaaS and real-world problems. Passionate about turning ideas into scalable products, shipping fast, and learning in public. Open-source enthusiast focused on developer tools, automation, and making tech more accessible.
 
